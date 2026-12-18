@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiohttp-veerswap"
+version = "1.0.0"
+description = "Async aiohttp client for VeerSwap read-only multi-chain catalog API and address/memo pre-flight checks"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.9.0",
+]
+
+[project.urls]
+Homepage = "https://veerswap.com/"
+Documentation = "https://veerswap.com/openapi.json"
+Repository = "https://github.com/naonao7k7k-cloud/aiohttp-veerswap"
